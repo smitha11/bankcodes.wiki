@@ -1,0 +1,1 @@
+[kallappanna awade ichalkaranji janata sahakari bank limited micr code](https://bankcodez.com/kallappanna-awade-ichalkaranji-janata-sahakari-bank-limited-micr-code)
