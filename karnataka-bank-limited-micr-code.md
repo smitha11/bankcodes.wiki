@@ -1,0 +1,1 @@
+[karnataka bank limited micr code](https://bankcodez.com/karnataka-bank-limited-micr-code)
