@@ -1,0 +1,1 @@
+[ karnataka bank limited swift code](https://bankcodez.com/karnataka-bank-limited-swift-code)
