@@ -1,0 +1,1 @@
+[jp morgan bank swift code](https://bankcodez.com/jp-morgan-bank-swift-code)
