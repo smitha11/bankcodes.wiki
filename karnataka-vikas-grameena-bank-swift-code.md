@@ -1,0 +1,1 @@
+[karnataka vikas grameena bank swift code](https://bankcodez.com/karnataka-vikas-grameena-bank-swift-code)
